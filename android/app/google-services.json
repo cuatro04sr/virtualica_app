@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "783876427766",
+    "project_id": "virtualica-eeb8a",
+    "storage_bucket": "virtualica-eeb8a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783876427766:android:c0ec2ff0ad1f28263581d7",
+        "android_client_info": {
+          "package_name": "com.example.virtualica_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "783876427766-hf27bqjmk54fntalrrd38j2aaen9mnog.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2CrIS0NvDmxp7l5b6gvxov-Mo1NbQUGs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "783876427766-hf27bqjmk54fntalrrd38j2aaen9mnog.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
